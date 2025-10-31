@@ -1,0 +1,32 @@
+# Maven
+target/
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+logs/
+
+# Java
+*.class
+hs_err_pid*
+
+# IDEs and editors
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.factorypath
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+bin/
+out/
+build/
+
+
